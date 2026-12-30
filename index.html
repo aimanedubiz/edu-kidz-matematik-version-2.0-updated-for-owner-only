@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#081c34"><title>EDU KIDZ Math Heroes 2.0 — Mega Combo</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:"Trebuchet MS",Arial,sans-serif;color:#eaf6ff;background:#081b32}body{background:radial-gradient(ellipse at 80% 5%,#174d70 0,transparent 45%),radial-gradient(ellipse at 10% 80%,#183959 0,transparent 45%),#081b32}button,input,select{font:inherit}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ffe275;outline-offset:4px}button{cursor:pointer}main{max-width:1150px;margin:auto;padding:18px 22px 10px}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:17px}.brand{display:flex;align-items:center;gap:10px}.logo{width:66px;height:66px;object-fit:contain;filter:drop-shadow(0 4px 10px #0007)}.brand b{display:block;font-size:19px;letter-spacing:-.5px}.brand small{display:block;color:#79e5ff;font-weight:bold;font-size:11px;letter-spacing:1.5px}.profile{display:flex;align-items:center;gap:8px}.profile label{font-size:11px;color:#a6cde8;font-weight:bold;display:block;margin-bottom:4px}.profile select,.profile button,.profile input{border:1px solid #427097;border-radius:10px;padding:9px 10px;background:#112e4e;color:white;max-width:160px}.profile button{font-weight:bold;align-self:end;color:#092344;background:#ffdb75;border-color:#f8b835}.intro{display:flex;gap:20px;justify-content:space-between;align-items:center;border:1px solid #42799c;background:linear-gradient(110deg,#102c50,#153e62);border-radius:20px;padding:18px 23px;box-shadow:0 14px 30px #0004;position:relative;overflow:hidden}.intro h1{font-size:clamp(29px,4.4vw,52px);letter-spacing:-1.6px;line-height:1;margin:5px 0 10px}.intro .tag{color:#ffd975;font-size:12px;font-weight:bold;letter-spacing:3px}.intro p{color:#bfd7eb;margin:5px 0;font-size:15px}.summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;text-align:center;min-width:330px}.summary div{background:#071e38c7;border:1px solid #47779a;border-radius:13px;padding:13px 10px}.summary strong{display:block;color:#ffdf76;font-size:clamp(21px,2.8vw,31px);line-height:1.1}.summary span{font-size:11px;color:#c2daed}.sectionhead{display:flex;align-items:center;justify-content:space-between;margin:18px 0 10px;gap:10px}.sectionhead h2{margin:0;font-size:20px}.sectionhead span{color:#a5c8e3;font-size:12px}.years{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.year{position:relative;isolation:isolate;display:flex;min-height:166px;align-items:flex-end;overflow:hidden;border:1px solid #497696;border-radius:18px;background:#142f50;box-shadow:0 7px 0 #041526,0 12px 20px #0003;transition:transform .16s,border-color .16s}.year:before{content:"";position:absolute;inset:0;background-image:linear-gradient(90deg,#071d37f5 0%,#0a2138df 40%,#0a203d27 100%),var(--art);background-size:cover;background-position:center;z-index:-1}.year:hover{transform:translateY(-3px);border-color:#ffe175}.year:active{transform:translateY(2px)}.yearcontent{padding:15px 15px 12px;width:100%}.year h3{margin:0 0 4px;font-size:30px;line-height:1.05;letter-spacing:-.8px;color:#fff}.year .descriptor{font-size:11px;color:#c2dbef;max-width:80%;line-height:1.25}.year .count{font-weight:bold;font-size:14px;color:#ffdf77;margin:9px 0 1px}.year .meta{font-size:11px;color:#e3effb}.year .arrow{position:absolute;right:13px;bottom:14px;font-size:21px;background:#ffdb75;border-radius:11px;color:#122a47;padding:3px 11px;font-weight:bold}.track{height:5px;background:#abcde733;border-radius:30px;max-width:78%;margin-top:10px;overflow:hidden}.track i{display:block;background:linear-gradient(90deg,#57d9fc,#96f8bb);height:100%;min-width:0;transition:width .3s}.progress{font-size:10px;margin-top:4px;color:#a5cae6}.foot{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#96b8d3;font-size:11px;padding:20px 0 4px}.note{color:#ffda8a;font-size:12px;margin:8px 0}.modal{display:none;position:fixed;inset:0;background:#000a;z-index:5;place-items:center;padding:20px}.modal.open{display:grid}.modal section{width:min(100%,380px);background:#153556;border:1px solid #5d91b4;border-radius:18px;padding:22px;box-shadow:0 20px 55px #0008}.modal h2{margin:0 0 10px}.modal p{font-size:13px;color:#bccfe4}.modal input{display:block;width:100%;padding:12px;border-radius:10px;border:1px solid #78a4c0;background:#071f38;color:white}.modal .actions{display:flex;gap:8px;justify-content:flex-end;margin-top:14px}.modal button{padding:10px 15px;border:1px solid #537b9e;border-radius:10px;background:#264e75;color:white;font-weight:bold}.modal button.primary{background:#ffde78;color:#122742;border-color:#ffde78}
+@media(max-width:700px){main{padding:12px}.brand b{font-size:15px}.brand small{font-size:9px}.logo{width:46px;height:46px}.profile label{font-size:10px}.profile select{max-width:100px;padding:7px}.profile button{padding:7px;font-size:12px}.intro{display:block;padding:17px}.intro h1{font-size:30px}.intro p{font-size:12px}.summary{min-width:0;margin-top:12px;gap:7px}.summary div{padding:10px 4px}.summary strong{font-size:22px}.summary span{font-size:10px}.years{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.year{min-height:148px}.yearcontent{padding:11px}.year h3{font-size:24px}.year .descriptor{font-size:10px}.year .arrow{right:9px;bottom:10px;font-size:16px;padding:3px 8px}.year .meta,.progress{font-size:10px}.year .count{font-size:13px}.foot{display:block;line-height:1.7}.sectionhead h2{font-size:18px}}
+@media(orientation:landscape) and (max-height:500px){main{padding:8px 16px}.logo{width:40px;height:40px}header{margin-bottom:7px}.brand b{font-size:15px}.brand small{font-size:9px}.profile select,.profile button{padding:6px;font-size:11px}.intro{display:flex;padding:8px 14px;gap:14px}.intro h1{font-size:28px;margin:3px 0}.intro p{font-size:11px}.intro .tag{font-size:9px;letter-spacing:2px}.summary{min-width:250px;margin-top:0;gap:7px}.summary div{padding:7px 5px}.summary strong{font-size:20px}.summary span{font-size:9px}.sectionhead{margin:8px 0 5px}.sectionhead h2{font-size:15px}.years{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.year{min-height:102px;border-radius:12px;box-shadow:0 3px 0 #041526}.yearcontent{padding:7px 10px}.year h3{font-size:21px}.year .descriptor{font-size:9px}.year .count{margin:3px 0;font-size:12px}.year .meta{font-size:9px}.track{margin-top:5px;height:4px}.progress{font-size:9px}.year .arrow{font-size:14px;right:8px;bottom:8px;padding:2px 8px}.foot{padding:8px 0 0;font-size:9px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main><header><div class="brand"><img class="logo" src="assets/hub-logo.webp" alt="Logo EDU KIDZ GENIUS HEROES"><div><b>EDU KIDZ MATH HEROES 2.0</b><small>MATEMATIK BAHASA MELAYU</small></div></div><div class="profile"><div><label for="profile">Profil Hero</label><select id="profile" aria-label="Pilih profil Hero"></select></div><button id="add" type="button">+ Profil</button></div></header>
+<section class="intro"><div><div class="tag">MEGA COMBO</div><h1>Jelajah Dunia Matematik</h1><p>Pilih tahun, selesaikan misi dan bina kemahiran bersama BOLT.</p></div><div class="summary"><div><strong>19,920</strong><span>Soalan</span></div><div><strong>332</strong><span>Subtopik</span></div><div><strong>996</strong><span>Misi</span></div></div></section>
+<div class="sectionhead"><h2>Pilih tahun anda</h2><span id="total-progress">0 / 996 misi selesai</span></div>
+<section class="years" id="years" aria-label="Pilihan Tahun 1 hingga 6"></section>
+<noscript>Aktifkan JavaScript untuk melihat profil dan kemajuan. <a href="tahun-1/index.html">Tahun 1</a> · <a href="tahun-2/index.html">Tahun 2</a> · <a href="tahun-3/index.html">Tahun 3</a> · <a href="tahun-4/index.html">Tahun 4</a> · <a href="tahun-5/index.html">Tahun 5</a> · <a href="tahun-6/index.html">Tahun 6</a></noscript>
+<p id="storage-note" class="note" hidden></p>
+<footer class="foot"><span>owned by EDU KIDZ GENIUS HEROES</span><span>Progres disimpan pada pelayar dan peranti ini.</span></footer></main>
+<div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><section><h2 id="modal-title">Profil Hero baharu</h2><p>Profil berasingan membolehkan setiap anak menyimpan progres sendiri.</p><form id="create-profile"><input id="newname" maxlength="22" placeholder="Nama atau nama panggilan" required autocomplete="off"><p id="error" class="note" role="alert"></p><div class="actions"><button type="button" id="cancel">Batal</button><button type="submit" class="primary">Simpan</button></div></form></section></div>
+<script>
+const META=[
+  {
+    "year": 1,
+    "count": 2760,
+    "topics": 8,
+    "subtopics": 46,
+    "missions": 138,
+    "key": "ekmh2-mega-y1-v6"
+  },
+  {
+    "year": 2,
+    "count": 3660,
+    "topics": 8,
+    "subtopics": 61,
+    "missions": 183,
+    "key": "ekmh2-mega-y2-v6"
+  },
+  {
+    "year": 3,
+    "count": 3960,
+    "topics": 9,
+    "subtopics": 66,
+    "missions": 198,
+    "key": "ekmh2-mega-y3-v6"
+  },
+  {
+    "year": 4,
+    "count": 3780,
+    "topics": 8,
+    "subtopics": 63,
+    "missions": 189,
+    "key": "ekmh2-mega-y4-v6"
+  },
+  {
+    "year": 5,
+    "count": 3480,
+    "topics": 8,
+    "subtopics": 58,
+    "missions": 174,
+    "key": "ekmh2-mega-y5-v6"
+  },
+  {
+    "year": 6,
+    "count": 2280,
+    "topics": 8,
+    "subtopics": 38,
+    "missions": 114,
+    "key": "ekmh2-mega-y6-v6"
+  }
+];
+const COPY=['Asas nombor dan pengiraan','Nombor, operasi dan ukuran','Kemahiran matematik harian','Pecahan, ukuran dan koordinat','Nombor besar dan data','Zon masa, bulatan dan kebolehjadian'];
+const KEY='ekmh2-mega-profile',REG='ekmh2-mega-profiles',BAD=new Set(['__proto__','constructor','prototype']);const $=id=>document.getElementById(id);
+let storageOK=true;
+function getItem(k){try{return localStorage.getItem(k)}catch{storageOK=false;return null}}
+function setItem(k,v){try{localStorage.setItem(k,v)}catch{storageOK=false}}
+function read(k,d){try{return JSON.parse(getItem(k)||'null')??d}catch{return d}}
+function valid(n){return typeof n==='string'&&n.trim()&&n.length<=22&&!BAD.has(n)}
+let active=getItem(KEY)||'Tetamu';if(!valid(active))active='Tetamu';
+function games(){return META.map(m=>{const r=read(m.key,{});return r&&typeof r==='object'&&!Array.isArray(r)?r:{}})}
+function profiles(){const r=read(REG,[]);return [...new Set(['Tetamu',active,...(Array.isArray(r)?r:[]),...games().flatMap(x=>Object.keys(x))])].filter(valid)}
+function displayCount(n){return n.toLocaleString('en-US')}
+function completed(data,m){if(!Object.hasOwn(data,active))return 0;const a=data[active]?.stats;if(!a||typeof a!=='object')return 0;let done=0;
+for(const world of Object.values(a)){if(world&&typeof world.stages==='object'&&world.stages)done+=Object.values(world.stages).filter(s=>s&&Number(s.stars)>0).length}
+return Math.min(done,m.missions)}
+function render(){const sel=$('profile');sel.textContent='';for(const name of profiles()){const o=document.createElement('option');o.value=o.textContent=name;sel.append(o)}sel.value=active;let total=0;const data=games();$('years').innerHTML=META.map((m,i)=>{const done=completed(data[i],m);total+=done;const pct=done/m.missions*100;return '<a class="year" data-year="'+m.year+'" href="tahun-'+m.year+'/index.html" style="--art:url(assets/year-'+m.year+'.webp)"><div class="yearcontent"><h3>Tahun '+m.year+'</h3><div class="descriptor">'+COPY[i]+'</div><div class="count">'+displayCount(m.count)+' soalan</div><div class="meta">'+m.subtopics+' subtopik · '+m.missions+' misi</div><div class="track"><i style="width:'+pct+'%"></i></div><div class="progress">'+done+' / '+m.missions+' misi selesai</div></div><span class="arrow" aria-hidden="true">›</span></a>'}).join('');$('total-progress').textContent=total+' / 996 misi selesai';if(!storageOK||location.protocol==='file:'){$('storage-note').hidden=false;$('storage-note').textContent='Untuk penyimpanan progres merentas tahun, buka Mega Combo melalui GitHub Pages atau pelayan web.'}}
+function choose(n){if(!valid(n))return;active=n;setItem(KEY,n);setItem(REG,JSON.stringify(profiles()));render()}
+$('profile').onchange=e=>choose(e.target.value);$('add').onclick=()=>{$('newname').value='';$('error').textContent='';$('modal').classList.add('open');$('newname').focus()};$('cancel').onclick=()=>$('modal').classList.remove('open');$('create-profile').onsubmit=e=>{e.preventDefault();const n=$('newname').value.trim();if(!valid(n)){$('error').textContent='Sila masukkan nama yang sah.';return}choose(n);$('modal').classList.remove('open')};window.addEventListener('pageshow',()=>{const n=getItem(KEY);if(valid(n))active=n;render()});window.addEventListener('storage',()=>{const n=getItem(KEY);if(valid(n))active=n;render()});render();
+</script></body></html>

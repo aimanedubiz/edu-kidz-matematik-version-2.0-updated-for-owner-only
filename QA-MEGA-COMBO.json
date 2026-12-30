@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "annualQuestionCounts": [
+    2760,
+    3660,
+    3960,
+    3780,
+    3480,
+    2280
+  ],
+  "total": 19920,
+  "missionCount": 996,
+  "profileAcrossYears": true,
+  "progressAggregation": true,
+  "guestIsolated": true,
+  "returnLinks": true,
+  "scope": "DOM simulation, not actual browser/device"
+}
